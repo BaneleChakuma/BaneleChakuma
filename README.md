@@ -171,7 +171,7 @@ that same foundation rather than being needed to prove the concept works.
 - Writing tests before the code they test — unit, acceptance and end-to-end
 
 <!-- latest-commit:start -->
-**Latest commit:** [Point README demo video to the 1440p upload](https://github.com/BaneleChakuma/safeshelf-tembisa/commit/41da1c842976215db46c47c220d976afb4169c10) in [safeshelf-tembisa](https://github.com/BaneleChakuma/safeshelf-tembisa) · 29 Oct 2026
+**Latest commit:** [fix: migrate to material\_ui package and remove bootstrap workflow](https://github.com/BaneleChakuma/career-switch/commit/7397c24be456bbcfa2a3edd9045723c77e8bdf35) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 26 Nov 2026
 <!-- latest-commit:end -->
 
 <picture>
