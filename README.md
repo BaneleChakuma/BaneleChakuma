@@ -171,7 +171,7 @@ that same foundation rather than being needed to prove the concept works.
 - Writing tests before the code they test — unit, acceptance and end-to-end
 
 <!-- latest-commit:start -->
-**Latest commit:** [fix: migrate to material\_ui package and remove bootstrap workflow](https://github.com/BaneleChakuma/career-switch/commit/7397c24be456bbcfa2a3edd9045723c77e8bdf35) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 26 Nov 2026
+**Latest commit:** [Verify repo, CI pipeline and branch protection (\#110)](https://github.com/BaneleChakuma/career-switch/commit/0e002d961754cf38f16236cdaf0a6fc627fcc5cb) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 26 Nov 2026
 <!-- latest-commit:end -->
 
 <picture>
