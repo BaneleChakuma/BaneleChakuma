@@ -47,6 +47,46 @@ is unfamiliar.
   <img width="100%" alt="" src="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/divider-dark.svg">
 </picture>
 
+<a name="now-building"></a>
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/headings/now-building-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/headings/now-building-light.svg">
+  <img alt="Now Building: Career Switch" src="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/headings/now-building-dark.svg">
+</picture>
+</h3>
+
+<a href="https://github.com/BaneleChakuma/career-switch">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/career-switch-card-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/career-switch-card-light.svg">
+  <img width="100%" alt="Career Switch: a Flutter app that helps people switch into tech, from a clarity quiz to a first tech job. View the repository." src="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/career-switch-card-dark.svg">
+</picture>
+</a>
+
+A **Flutter** app (Android first, web next) that helps people switch into tech, one step at a
+time: a short **clarity quiz**, the tech roles that fit you best, a taster of each role, and a
+**weekly learning plan** that has you learning by building real projects — all the way to
+applying for your first tech job.
+
+- **Built like a real product**: planned as 24 two-week sprints on a GitHub project board, with
+  user stories, acceptance criteria and story points
+- **Test-first**: logic in plain Dart with unit tests written before the code, and widget tests
+  for the screens
+- **CI/CD from day one**: GitHub Actions formats, analyses and tests every pull request, and a
+  tagged release builds a signed app bundle for Google Play
+- **Backend on Supabase**: Postgres, auth and row-level security, so each person only sees their
+  own plan and progress
+- **Real testers**: the app goes to a closed test on Google Play before launch
+
+[github.com/BaneleChakuma/career-switch](https://github.com/BaneleChakuma/career-switch)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/divider-light.svg">
+  <img width="100%" alt="" src="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/divider-dark.svg">
+</picture>
+
 <a name="featured-project"></a>
 <h3>
 <picture>
@@ -165,7 +205,7 @@ that same foundation rather than being needed to prove the concept works.
 </picture>
 </h3>
 
-- Learning mobile development with **Dart and Flutter**, with unit and widget tests for every feature
+- Building **Career Switch** in Dart and Flutter, with unit and widget tests for every feature
 - Writing tests before the code they test — unit, acceptance and end-to-end
 - Setting up CI/CD with GitHub Actions so every change is formatted, analysed and tested before it merges
 - Designing clean schemas and role-based access, with privacy (POPIA) built in from the start

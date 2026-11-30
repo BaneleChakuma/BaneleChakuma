@@ -23,7 +23,7 @@ from svgkit import (EXPO_OUT, RADIUS, THEMES, brackets, escape, f, font_css, gla
 ROOT = Path(__file__).resolve().parent.parent
 LOGIN = os.environ.get('GH_LOGIN', 'BaneleChakuma')
 # repos kept out of the README's latest-commit line
-HIDDEN = {LOGIN, 'career-switch'}
+HIDDEN = {LOGIN}
 README = ROOT / 'README.md'
 OUT = ROOT / 'assets' / 'activity'
 START, END = '<!-- latest-commit:start -->', '<!-- latest-commit:end -->'

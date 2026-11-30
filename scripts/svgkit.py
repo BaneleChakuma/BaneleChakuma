@@ -669,22 +669,19 @@ def uniq(svg):
 
 
 # ------------------------------------------------------------------ featured project card
-def project_card(theme_name):
-    """SafeShelf Tembisa card: title, one-liner, stack and a small animated truck-to-shelf scene."""
+def _project_card(theme_name, label, title, sub, stack, alt, scene, scene_text=''):
+    """Shared project card: label, title, one-liner, stack, CTA, and a small animated scene on the right."""
     th = THEMES[theme_name]
     W, H = 840, 222
-    label, title = 'FEATURED PROJECT', 'SafeShelf Tembisa'
-    sub = 'From the delivery truck to the shelf'
-    stack = 'Python · SQLite · pytest · GitHub Actions'
     cta = 'View the repo'
-    css = font_css({700: title, 600: label + cta, 500: stack, 400: sub})
+    css = font_css({700: title, 600: label + cta, 500: stack + scene_text, 400: sub})
     px, py, pw, ph, pr = 16, 16, 808, 190, RADIUS['panel']
     x0, x1 = px + 26, px + pw - 26          # 42 .. 798
     sdefs, sbody, sedge = stage(th, W, H, key=(0.82, 0.22, 0.6), fill=(0.04, 1.05, 0.7), dots=False)
     gdefs, gbody = glass(th, px, py, pw, ph, W, H, pr)
     cw = 14 + tw(cta, 13) + 12 + 12 + 12
     cy0, ch = 148, 34
-    p = [svg_open(W, H, 'SafeShelf Tembisa: tracking food from the delivery truck to the shelf. View the repository.'),
+    p = [svg_open(W, H, alt),
          style(css), '<defs>', sdefs, gdefs,
          lin('nm', [(0, th['name0'], 1), (0.55, th['name1'], 1), (1, th['name2'], 1)], 0, 0, 0.9, 1),
          lin('bf', [(0, th['btn0'], 1), (1, th['btn1'], 1)], 0, 0, 1, 1),
@@ -714,7 +711,15 @@ def project_card(theme_name):
     p.append(f'<g>{nudge(reach, 7.0)}{arrow(x0 + cw - 18, cy0 + ch / 2, th["btn_text"])}</g>')
     p.append('</g>')
 
-    # scene: truck on the ground line, route, shelf (right edge on the content edge)
+    p.append(scene(th, x0, x1))
+    p.append(sedge)
+    p.append('</svg>')
+    return ''.join(p)
+
+
+def _shelf_scene(th, x0, x1):
+    """Truck on the ground line, a route, and a shelf where one expired item gets flagged."""
+    p = []
     s = th['line']
     sw_, sh = 116, 100
     sx, sy = x1 - sw_, 61
@@ -755,9 +760,64 @@ def project_card(theme_name):
                 p.append(f'<rect x="{ix}" y="{f(iy)}" width="18" height="20" rx="2.5" fill="{th["chip1"]}" stroke="{s}" stroke-width="1.1" stroke-opacity="0.75">'
                          f'<animate attributeName="stroke-opacity" values="0.75;0.75;1;0.75" keyTimes="0;0.2;0.24;0.32" dur="{period}s" repeatCount="indefinite"/></rect>')
     p.append('</g>')
-    p.append(sedge)
-    p.append('</svg>')
     return ''.join(p)
+
+
+def project_card(theme_name):
+    """SafeShelf Tembisa card with the truck-to-shelf scene."""
+    return _project_card(theme_name, 'FEATURED PROJECT', 'SafeShelf Tembisa', 'From the delivery truck to the shelf',
+                         'Python · SQLite · pytest · GitHub Actions',
+                         'SafeShelf Tembisa: tracking food from the delivery truck to the shelf. View the repository.', _shelf_scene)
+
+
+CS_STEPS = ['quiz', 'roles', 'plan', 'build', 'hired']
+
+
+def career_scene(th, x0, x1):
+    """A rising path of steps (quiz -> roles -> plan -> build -> hired) with a packet climbing it."""
+    s = th['line']
+    n = len(CS_STEPS)
+    xs = [x1 - 300 + i * 72 for i in range(n)]
+    ys = [146 - i * 21 for i in range(n)]
+    period = 6.0
+    out = ['<g>' + reveal(0.5, 0.8, 0)]
+    for i in range(n - 1):
+        out.append(f'<line x1="{xs[i]}" y1="{ys[i]}" x2="{xs[i + 1]}" y2="{ys[i + 1]}" stroke="{th["accent"]}" stroke-width="1.6" '
+                   f'stroke-linecap="round" stroke-dasharray="0.01 5" opacity="0.85">'
+                   f'<animate attributeName="stroke-dashoffset" values="10.02;0" dur="1.4s" repeatCount="indefinite"/></line>')
+    for i, (x, y) in enumerate(zip(xs, ys)):
+        arrive = i * period / n * 0.8
+        pulse = f'dur="{period}s" begin="{f(arrive)}s" repeatCount="indefinite"'
+        last = i == n - 1
+        out.append(f'<circle cx="{x}" cy="{y}" r="17" fill="url(#pk)" opacity="0">'
+                   f'<animate attributeName="opacity" values="0;0.75;0;0" keyTimes="0;0.08;0.3;1" {pulse}/></circle>')
+        if last:
+            out.append(f'<circle cx="{x}" cy="{y}" r="18" fill="url(#fg)" opacity="0.5">'
+                       f'<animate attributeName="opacity" values="0.25;0.8;0.25" dur="2.4s" repeatCount="indefinite"/></circle>')
+            out.append(diamond(x, y, 22, 3.5, fill=th['accent'], fill_opacity='0.35', stroke=th['accent'], stroke_width='1.4'))
+        else:
+            out.append(diamond(x, y, 22, 3.5, fill=th['stage0'], fill_opacity='0.6', stroke=s, stroke_width='1.2'))
+        out.append(diamond(x, y, 8, 1.2, fill=th['soft'], opacity='0.4')[:-2]
+                   + f'><animate attributeName="opacity" values="0.4;1;0.4;0.4" keyTimes="0;0.08;0.3;1" {pulse}/></rect>')
+        out.append(f'<text x="{x}" y="{y + 34}" font-size="10.5" font-weight="500" letter-spacing="0.6" '
+                   f'text-anchor="middle" fill="{th["accent"] if last else th["muted"]}">{CS_STEPS[i]}</text>')
+    # one packet climbing the whole path
+    pts = ';'.join(f'{x} {y}' for x, y in zip(xs, ys))
+    kt = ';'.join(f(i / (n - 1) * 0.8) for i in range(n))
+    out.append(f'<g opacity="0"><animateTransform attributeName="transform" type="translate" values="{pts};{xs[-1]} {ys[-1]}" '
+               f'keyTimes="{kt};1" dur="{period}s" repeatCount="indefinite"/>'
+               f'<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.78;0.82;1" dur="{period}s" repeatCount="indefinite"/>'
+               f'<circle cx="0" cy="0" r="7" fill="url(#pk)" opacity="0.8"/><circle cx="0" cy="0" r="2.4" fill="{th["packet"]}"/></g>')
+    out.append('</g>')
+    return ''.join(out)
+
+
+def career_card(theme_name):
+    """Career Switch card with the rising-steps scene."""
+    return _project_card(theme_name, 'NOW BUILDING', 'Career Switch', 'Helping people switch into tech, one step at a time',
+                         'Flutter · Dart · Supabase · GitHub Actions',
+                         'Career Switch: a Flutter app that helps people switch into tech, from a clarity quiz to a first tech job. View the repository.',
+                         career_scene, ''.join(CS_STEPS))
 
 
 # ------------------------------------------------------------------ pipeline diagram
