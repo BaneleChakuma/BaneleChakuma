@@ -354,14 +354,14 @@ def diamond(cx, cy, s, rx, **attrs):
 
 
 # ------------------------------------------------------------------ header
-PIPE_STEPS = ['extract', 'validate', 'clean', 'load']
+PIPE_STEPS = ['plan', 'test', 'build', 'ship']
 
 
 def header(theme_name):
     th = THEMES[theme_name]
     W, H = 900, 250
     name = 'BANELE CHAKUMA'
-    title = 'ASPIRING DATA ENGINEER'
+    title = 'ASPIRING SOFTWARE ENGINEER'
     lines = ['Hello reader', 'welcome to my github profile', 'making a difference with tech']
     label = 'STATUS'
     fs_tag = 17
@@ -384,7 +384,7 @@ def header(theme_name):
                                 panel=(px, py, pw, ph, pr), dots_begin=0.85)
     gdefs, gbody = glass(th, px, py, pw, ph, W, H, pr)
 
-    p = [svg_open(W, H, 'Banele Chakuma, Aspiring Data Engineer'), style(css), '<defs>', sdefs, gdefs]
+    p = [svg_open(W, H, 'Banele Chakuma, Aspiring Software Engineer'), style(css), '<defs>', sdefs, gdefs]
     p.append(lin('nm', [(0, th['name0'], 1), (0.5, th['name1'], 1), (1, th['name2'], 1)], 0, 0, 0.55, 1))
     p.append(lin('dv', [(0, th['accent'], 0.75), (1, th['accent'], 0)], 124, 0, 818, 0, user=True))
     p.append(lin('dv2', [(0, th['soft'], 0.95), (0.08, th['accent'], 0.7), (0.5, th['accent'], 0.22), (1, th['accent'], 0)], x0, 0, x1, 0, user=True))
@@ -461,7 +461,7 @@ def header(theme_name):
 
 
 def pipeline_motif(th, entrance, xs, y):
-    """Small animated extract -> validate -> clean -> load pipeline (words from the README)."""
+    """Small animated plan -> test -> build -> ship loop: how I work."""
     period = 3.6
     out = ['<g>' + entrance]
     for i in range(3):

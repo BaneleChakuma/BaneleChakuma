@@ -22,6 +22,8 @@ from svgkit import (EXPO_OUT, RADIUS, THEMES, brackets, escape, f, font_css, gla
 
 ROOT = Path(__file__).resolve().parent.parent
 LOGIN = os.environ.get('GH_LOGIN', 'BaneleChakuma')
+# repos kept out of the README's latest-commit line
+HIDDEN = {LOGIN, 'career-switch'}
 README = ROOT / 'README.md'
 OUT = ROOT / 'assets' / 'activity'
 START, END = '<!-- latest-commit:start -->', '<!-- latest-commit:end -->'
@@ -109,9 +111,9 @@ def top_languages(repos, limit=4):
 
 
 def latest_commit(repos):
-    """Newest non-merge commit by me on a default branch, skipping this profile repo."""
+    """Newest non-merge commit by me on a default branch, skipping this profile repo and HIDDEN repos."""
     for repo in repos:
-        if repo['name'] == LOGIN or not repo.get('defaultBranchRef'):
+        if repo['name'] in HIDDEN or not repo.get('defaultBranchRef'):
             continue
         for c in repo['defaultBranchRef']['target']['history']['nodes']:
             author = (c.get('author') or {}).get('user') or {}

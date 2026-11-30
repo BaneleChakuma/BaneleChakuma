@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/header-light.svg">
-  <img width="100%" alt="Banele Chakuma, Aspiring Data Engineer. Hello reader, welcome to my github profile, making a difference with tech." src="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/header-dark.svg">
+  <img width="100%" alt="Banele Chakuma, Aspiring Software Engineer. Hello reader, welcome to my github profile, making a difference with tech." src="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/header-dark.svg">
 </picture>
 
 </div>
@@ -64,7 +64,7 @@ is unfamiliar.
 </picture>
 </a>
 
-A data pipeline that tracks food **from the delivery truck to the shelf** in Tembisa, tackling
+A tested Python pipeline that tracks food **from the delivery truck to the shelf** in Tembisa, tackling
 two problems at once: expired or spoiled food sold in local stores, and the risk of delivery
 trucks being hijacked.
 
@@ -104,19 +104,19 @@ that same foundation rather than being needed to prove the concept works.
   <img width="100%" alt="" src="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/divider-dark.svg">
 </picture>
 
-<a name="languages-and-data"></a>
+<a name="languages-and-frameworks"></a>
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/headings/languages-and-data-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/headings/languages-and-data-light.svg">
-  <img alt="Languages & Data" src="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/headings/languages-and-data-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/headings/languages-and-frameworks-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/headings/languages-and-frameworks-light.svg">
+  <img alt="Languages & Frameworks" src="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/headings/languages-and-frameworks-dark.svg">
 </picture>
 </h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/skills/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/skills/languages-light.svg">
-  <img alt="Python, SQL, SQLite" src="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/skills/languages-dark.svg">
+  <img alt="Python, Dart, Flutter, SQL, SQLite" src="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/skills/languages-dark.svg">
 </picture>
 
 <a name="tools-and-workflow"></a>
@@ -131,7 +131,7 @@ that same foundation rather than being needed to prove the concept works.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/skills/tools-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/skills/tools-light.svg">
-  <img alt="Git, GitHub Actions, pytest, IntelliJ IDEA" src="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/skills/tools-dark.svg">
+  <img alt="Git, GitHub Actions, GitLab CI, Docker, pytest, IntelliJ IDEA" src="https://raw.githubusercontent.com/BaneleChakuma/BaneleChakuma/master/assets/skills/tools-dark.svg">
 </picture>
 
 <picture>
@@ -165,10 +165,10 @@ that same foundation rather than being needed to prove the concept works.
 </picture>
 </h3>
 
-- Building a data pipeline end-to-end: extract, validate, clean, load — with a real test suite driving the design
-- Practicing schema design: keys, constraints, and role-based SQL views
-- Learning data governance and privacy rules (POPIA) as first-class parts of a pipeline, not an afterthought
+- Learning mobile development with **Dart and Flutter**, with unit and widget tests for every feature
 - Writing tests before the code they test — unit, acceptance and end-to-end
+- Setting up CI/CD with GitHub Actions so every change is formatted, analysed and tested before it merges
+- Designing clean schemas and role-based access, with privacy (POPIA) built in from the start
 
 <!-- latest-commit:start -->
 **Latest commit:** [feat: release signing and Play release workflow (\#115)](https://github.com/BaneleChakuma/career-switch/commit/79fb47f86291989948eeecb8c16126bc6726f390) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 30 Nov 2026
