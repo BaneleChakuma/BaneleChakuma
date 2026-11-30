@@ -211,7 +211,7 @@ that same foundation rather than being needed to prove the concept works.
 - Designing clean schemas and role-based access, with privacy (POPIA) built in from the start
 
 <!-- latest-commit:start -->
-**Latest commit:** [Point README demo video to the 1440p upload](https://github.com/BaneleChakuma/safeshelf-tembisa/commit/41da1c842976215db46c47c220d976afb4169c10) in [safeshelf-tembisa](https://github.com/BaneleChakuma/safeshelf-tembisa) · 29 Oct 2026
+**Latest commit:** [feat: release signing and Play release workflow (\#115)](https://github.com/BaneleChakuma/career-switch/commit/79fb47f86291989948eeecb8c16126bc6726f390) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 30 Nov 2026
 <!-- latest-commit:end -->
 
 <picture>
