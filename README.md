@@ -211,7 +211,7 @@ that same foundation rather than being needed to prove the concept works.
 - Designing clean schemas and role-based access, with privacy (POPIA) built in from the start
 
 <!-- latest-commit:start -->
-**Latest commit:** [feat: release signing and Play release workflow (\#115)](https://github.com/BaneleChakuma/career-switch/commit/79fb47f86291989948eeecb8c16126bc6726f390) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 30 Nov 2026
+**Latest commit:** [feat: quiz flow, one question per screen with progress (\#12) (\#141)](https://github.com/BaneleChakuma/career-switch/commit/0b363cdc5e7147e588bb8514d79a96baaaf88113) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 1 Dec 2026
 <!-- latest-commit:end -->
 
 <picture>
