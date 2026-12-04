@@ -211,7 +211,7 @@ that same foundation rather than being needed to prove the concept works.
 - Designing clean schemas and role-based access, with privacy (POPIA) built in from the start
 
 <!-- latest-commit:start -->
-**Latest commit:** [feat(security): RLS guardrails before the first table (\#128) (\#171)](https://github.com/BaneleChakuma/career-switch/commit/44498e4b986aa01de0b6a6eec7cdfa72de7e2159) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 2 Dec 2026
+**Latest commit:** [chore(release): v0.2.0 for the first testers (\#174)](https://github.com/BaneleChakuma/career-switch/commit/e18f54b5cee85ea1439ed901f0b4baa67f0b4584) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 3 Dec 2026
 <!-- latest-commit:end -->
 
 <picture>
