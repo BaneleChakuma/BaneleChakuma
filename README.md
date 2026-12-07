@@ -211,7 +211,7 @@ that same foundation rather than being needed to prove the concept works.
 - Designing clean schemas and role-based access, with privacy (POPIA) built in from the start
 
 <!-- latest-commit:start -->
-**Latest commit:** [chore(release): v0.2.0 for the first testers (\#174)](https://github.com/BaneleChakuma/career-switch/commit/e18f54b5cee85ea1439ed901f0b4baa67f0b4584) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 3 Dec 2026
+**Latest commit:** [chore(auth): ask for the Supabase token in push\_auth\_settings.sh (\#201)](https://github.com/BaneleChakuma/career-switch/commit/24766ddd7b1fa4e64a1af358584539bc3e005c39) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 7 Dec 2026
 <!-- latest-commit:end -->
 
 <picture>
