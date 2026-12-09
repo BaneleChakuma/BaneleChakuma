@@ -211,7 +211,7 @@ that same foundation rather than being needed to prove the concept works.
 - Designing clean schemas and role-based access, with privacy (POPIA) built in from the start
 
 <!-- latest-commit:start -->
-**Latest commit:** [docs(auth): read the Play signing SHA-1 from the installed app (\#206)](https://github.com/BaneleChakuma/career-switch/commit/7a19ead64d67e99836247040e7e990032fa86bf5) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 8 Dec 2026
+**Latest commit:** [feat(ui): show the paper plane on account screens when offline (\#209)…](https://github.com/BaneleChakuma/career-switch/commit/6e403ce9819ea7ee057fd5034a54ce7311b5e4f4) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 9 Dec 2026
 <!-- latest-commit:end -->
 
 <picture>
