@@ -211,7 +211,7 @@ that same foundation rather than being needed to prove the concept works.
 - Designing clean schemas and role-based access, with privacy (POPIA) built in from the start
 
 <!-- latest-commit:start -->
-**Latest commit:** [feat(ui): show the paper plane on account screens when offline (\#209)…](https://github.com/BaneleChakuma/career-switch/commit/6e403ce9819ea7ee057fd5034a54ce7311b5e4f4) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 9 Dec 2026
+**Latest commit:** [feat(accounts): save quiz results and chosen role to the account (\#23…](https://github.com/BaneleChakuma/career-switch/commit/3f0676a629c2cc25c4e78ed8625b4129102ed78b) in [career-switch](https://github.com/BaneleChakuma/career-switch) · 10 Dec 2026
 <!-- latest-commit:end -->
 
 <picture>
